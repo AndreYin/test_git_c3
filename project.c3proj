@@ -147,7 +147,7 @@
 			"bundled": false
 		}
 	],
-	"uniqueId": "w3y8j6c7j20",
+	"uniqueId": "u5n874a6mbv",
 	"objectTypes": {
 		"items": [],
 		"subfolders": [
@@ -249,7 +249,8 @@
 							"En_Spikes",
 							"En_Squirrel",
 							"En_Stalactite",
-							"Spawner_Fish"
+							"Spawner_Fish",
+							"En_Beetle2"
 						],
 						"subfolders": [],
 						"name": "Enemies"

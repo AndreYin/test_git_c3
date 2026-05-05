@@ -1,0 +1,242 @@
+{
+	"name": "En_Beetle2",
+	"plugin-id": "Sprite",
+	"sid": 334617679116396,
+	"isGlobal": false,
+	"instanceVariables": [
+		{
+			"name": "Direction",
+			"type": "string",
+			"desc": "",
+			"show": true,
+			"sid": 381718786551219
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Platform",
+			"name": "Platform",
+			"sid": 352027944785532
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 32,
+						"height": 32,
+						"originX": 0.5,
+						"originY": 1,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 6685628,
+						"collisionPoly": {
+							"points": [
+								0.9375,
+								1,
+								0.0625,
+								1,
+								0.0625,
+								0.59375,
+								0.9375,
+								0.59375
+							]
+						},
+						"useCollisionPoly": true,
+						"imagePoints": [
+							{
+								"name": "Center",
+								"x": 0.5,
+								"y": 0.78125
+							}
+						],
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 32,
+						"height": 32,
+						"originX": 0.5,
+						"originY": 1,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 1918838,
+						"collisionPoly": {
+							"points": [
+								0.9375,
+								1,
+								0.0625,
+								1,
+								0.0625,
+								0.59375,
+								0.9375,
+								0.59375
+							]
+						},
+						"useCollisionPoly": true,
+						"imagePoints": [
+							{
+								"name": "Center",
+								"x": 0.5,
+								"y": 0.78125
+							}
+						],
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 32,
+						"height": 32,
+						"originX": 0.5,
+						"originY": 1,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 2301596,
+						"collisionPoly": {
+							"points": [
+								0.9375,
+								1,
+								0.0625,
+								1,
+								0.0625,
+								0.59375,
+								0.9375,
+								0.59375
+							]
+						},
+						"useCollisionPoly": true,
+						"imagePoints": [
+							{
+								"name": "Center",
+								"x": 0.5,
+								"y": 0.78125
+							}
+						],
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 32,
+						"height": 32,
+						"originX": 0.5,
+						"originY": 1,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 1051019,
+						"collisionPoly": {
+							"points": [
+								0.9375,
+								1,
+								0.0625,
+								1,
+								0.0625,
+								0.59375,
+								0.9375,
+								0.59375
+							]
+						},
+						"useCollisionPoly": true,
+						"imagePoints": [
+							{
+								"name": "Center",
+								"x": 0.5,
+								"y": 0.78125
+							}
+						],
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 831051259754719,
+				"name": "walk",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 8
+			},
+			{
+				"frames": [
+					{
+						"width": 32,
+						"height": 32,
+						"originX": 0.5,
+						"originY": 1,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 3138146,
+						"collisionPoly": {
+							"points": [
+								0.9375,
+								1,
+								0.0625,
+								1,
+								0.0625,
+								0.59375,
+								0.9375,
+								0.59375
+							]
+						},
+						"useCollisionPoly": true,
+						"imagePoints": [
+							{
+								"name": "Center",
+								"x": 0.5,
+								"y": 0.78125
+							}
+						],
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 32,
+						"height": 32,
+						"originX": 0.5,
+						"originY": 1,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"imageSpriteId": 2205718,
+						"collisionPoly": {
+							"points": [
+								0.9375,
+								1,
+								0.0625,
+								1,
+								0.0625,
+								0.59375,
+								0.9375,
+								0.59375
+							]
+						},
+						"useCollisionPoly": true,
+						"imagePoints": [
+							{
+								"name": "Center",
+								"x": 0.5,
+								"y": 0.78125
+							}
+						],
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 747313363873546,
+				"name": "change_dir",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 10
+			}
+		],
+		"subfolders": []
+	}
+}
